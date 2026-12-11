@@ -8,9 +8,10 @@ const config = antfu(
       css: true,
     },
     e18e: false,
-    pnpm: true,
+    pnpm: false,
     rules: {
       'style/multiline-ternary': 0,
+      'antfu/reasonable-newline': 0,
       'jsdoc/empty-tags': 0,
       'node/prefer-global/process': 0,
       'no-console': 0,

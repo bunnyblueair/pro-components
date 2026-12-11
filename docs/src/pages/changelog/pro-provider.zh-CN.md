@@ -6,6 +6,27 @@ title: ProProvider 更新日志
 
 > 本页面同步 `packages/provider/CHANGELOG.md`，发布时由 `pnpm docs:changelog` 自动生成。
 
+## V2.1.0
+
+**发布日期：** 2026-12-11
+
+本版本包含 1 项摘要更新，涉及 `@antdv-vue/pro-provider`。
+
+### 版本摘要 Highlights
+
+- **@antdv-vue/pro-provider**: Upgrade all public packages to their next minor version.
+
+<details>
+<summary>展开依赖版本与完整详情</summary>
+
+### 完整详情 Details
+
+### 其他更新 Changes
+
+- **@antdv-vue/pro-provider**: Upgrade all public packages to their next minor version.
+
+</details>
+
 ## V2.0.0
 
 **发布日期：** 2026-08-27

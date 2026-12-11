@@ -6,6 +6,57 @@ title: Component Changelog
 
 > This page is generated from package `CHANGELOG.md` files. Run `pnpm bump` before publishing.
 
+## V2.2.0
+
+**Release date:** 2026-12-11
+
+This release shows 4 highlights from 12 updates across `@antdv-vue/pro-components`, `@antdv-vue/pro-layout`, `@antdv-vue/pro-form`, `@antdv-vue/pro-table`, `@antdv-vue/pro-card`, `@antdv-vue/pro-descriptions`, `@antdv-vue/pro-field`, `@antdv-vue/pro-listy`, `@antdv-vue/pro-provider`, `@antdv-vue/pro-skeleton`, `@antdv-vue/pro-utils`, `@antdv-vue/route-utils`.
+
+### Highlights
+
+- **@antdv-vue/pro-components**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-card**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-descriptions**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+- See folded details below for the remaining updates.
+
+<details>
+<summary>Show dependency versions</summary>
+
+### Details
+
+### Dependencies
+
+- **@antdv-vue/pro-components**: Updated dependencies
+  - @antdv-vue/pro-card@3.1.0
+  - @antdv-vue/pro-descriptions@1.1.0
+  - @antdv-vue/pro-field@2.1.0
+  - @antdv-vue/pro-form@2.2.0
+  - @antdv-vue/pro-layout@2.1.0
+  - @antdv-vue/pro-listy@2.1.0
+  - @antdv-vue/pro-provider@2.1.0
+  - @antdv-vue/pro-skeleton@1.1.0
+  - @antdv-vue/pro-table@2.1.0
+  - @antdv-vue/pro-utils@2.2.0
+  - @antdv-vue/route-utils@1.1.0
+
+### Changes
+
+- **@antdv-vue/pro-components**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-card**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-descriptions**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-form**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-layout**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-listy**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-provider**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-skeleton**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-table**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-utils**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/route-utils**: Upgrade all public packages to their next minor version.
+
+</details>
+
 ## V2.1.1
 
 **Release date:** 2026-09-09

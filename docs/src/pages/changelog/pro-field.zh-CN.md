@@ -6,6 +6,33 @@ title: ProField 更新日志
 
 > 本页面同步 `packages/field/CHANGELOG.md`，发布时由 `pnpm docs:changelog` 自动生成。
 
+## V2.1.0
+
+**发布日期：** 2026-12-11
+
+本版本包含 1 项摘要更新，涉及 `@antdv-vue/pro-field`。
+
+### 版本摘要 Highlights
+
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+
+<details>
+<summary>展开依赖版本与完整详情</summary>
+
+### 完整详情 Details
+
+### 依赖更新 Dependencies
+
+- **@antdv-vue/pro-field**: Updated dependencies
+  - @antdv-vue/pro-provider@2.1.0
+  - @antdv-vue/pro-utils@2.2.0
+
+### 其他更新 Changes
+
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+
+</details>
+
 ## V2.0.2
 
 **发布日期：** 2026-09-09

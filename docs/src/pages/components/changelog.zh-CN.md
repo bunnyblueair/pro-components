@@ -6,6 +6,57 @@ title: 组件更新日志
 
 > 本页面由各子包 `CHANGELOG.md` 自动生成。发布前运行 `pnpm bump` 更新。
 
+## V2.2.0
+
+**发布日期：** 2026-12-11
+
+本版本默认展示 4 条摘要，完整 12 项更新见折叠详情，涉及 `@antdv-vue/pro-components`、`@antdv-vue/pro-layout`、`@antdv-vue/pro-form`、`@antdv-vue/pro-table`、`@antdv-vue/pro-card`、`@antdv-vue/pro-descriptions`、`@antdv-vue/pro-field`、`@antdv-vue/pro-listy`、`@antdv-vue/pro-provider`、`@antdv-vue/pro-skeleton`、`@antdv-vue/pro-utils`、`@antdv-vue/route-utils`。
+
+### 版本摘要 Highlights
+
+- **@antdv-vue/pro-components**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-card**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-descriptions**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+- 更多更新见下方折叠详情。
+
+<details>
+<summary>展开依赖版本与完整详情</summary>
+
+### 完整详情 Details
+
+### 依赖更新 Dependencies
+
+- **@antdv-vue/pro-components**: Updated dependencies
+  - @antdv-vue/pro-card@3.1.0
+  - @antdv-vue/pro-descriptions@1.1.0
+  - @antdv-vue/pro-field@2.1.0
+  - @antdv-vue/pro-form@2.2.0
+  - @antdv-vue/pro-layout@2.1.0
+  - @antdv-vue/pro-listy@2.1.0
+  - @antdv-vue/pro-provider@2.1.0
+  - @antdv-vue/pro-skeleton@1.1.0
+  - @antdv-vue/pro-table@2.1.0
+  - @antdv-vue/pro-utils@2.2.0
+  - @antdv-vue/route-utils@1.1.0
+
+### 其他更新 Changes
+
+- **@antdv-vue/pro-components**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-card**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-descriptions**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-field**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-form**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-layout**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-listy**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-provider**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-skeleton**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-table**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/pro-utils**: Upgrade all public packages to their next minor version.
+- **@antdv-vue/route-utils**: Upgrade all public packages to their next minor version.
+
+</details>
+
 ## V2.1.1
 
 **发布日期：** 2026-09-09

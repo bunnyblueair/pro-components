@@ -119,6 +119,10 @@ export interface UseDragSortOptions<T = any> {
   rowKey: Ref<any>
   dragHandle: FunctionalComponent<any>
 }
+export interface UseDragSortResult {
+  DndContext: FunctionalComponent<any>
+  components: TableComponents<any>
+}
 function SortContainer(props: any, { slots }: any) {
   const { ref: $ref, ...rest } = props
   return (
@@ -161,7 +165,7 @@ function SortableItemCell(props: any, { slots }: any) {
     </td>
   )
 }
-export function useDragSort(props: UseDragSortOptions) {
+export function useDragSort(props: UseDragSortOptions): UseDragSortResult {
   const components = reactive<TableComponents<any>>(props.components?.value || {})
   const element = ref<HTMLElement | null>(null)
 

@@ -36,6 +36,7 @@ export default defineConfig({
       '@antdv-next/icons',
       'csstype',
       '@v-c/util',
+      'dayjs',
       /^antdv-next\//,
       /^@antdv-next\/cssinjs\//,
     ],

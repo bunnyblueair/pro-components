@@ -1,5 +1,17 @@
 # @antdv-vue/pro-field
 
+## 2.1.0
+
+### Minor Changes
+
+- Upgrade all public packages to their next minor version.
+
+### Patch Changes
+
+- Updated dependencies
+  - @antdv-vue/pro-provider@2.1.0
+  - @antdv-vue/pro-utils@2.2.0
+
 ## 2.0.2
 
 ### Patch Changes

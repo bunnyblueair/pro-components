@@ -1,6 +1,6 @@
 import { configure } from 'safe-stable-stringify'
 
-const stringify = configure({
+const stringify: ReturnType<typeof configure> = configure({
   bigint: true,
   circularValue: 'Magic circle!',
   deterministic: false,

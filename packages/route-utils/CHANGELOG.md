@@ -1,5 +1,11 @@
 # @antdv-vue/route-utils
 
+## 1.1.0
+
+### Minor Changes
+
+- Upgrade all public packages to their next minor version.
+
 ## 1.0.7
 
 ### Patch Changes

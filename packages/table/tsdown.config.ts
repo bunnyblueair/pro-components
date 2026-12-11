@@ -37,6 +37,7 @@ export default defineConfig({
       'csstype',
       '@v-c/util',
       '@v-c/resize-observer',
+      'dayjs',
       /^dayjs\//,
       /^antdv-next\//,
       /^@antdv-next\/cssinjs\//,

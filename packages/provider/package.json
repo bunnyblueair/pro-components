@@ -1,7 +1,7 @@
 {
   "name": "@antdv-vue/pro-provider",
   "type": "module",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "description": "@antdv-vue/pro-provider",
   "repository": {
     "type": "git",
@@ -51,12 +51,12 @@
   },
   "dependencies": {
     "@ant-design/fast-color": "^3.0.1",
-    "@antdv-next/cssinjs": "^1.0.6",
-    "@v-c/util": "^1.0.21",
-    "dayjs": "^1.11.20"
+    "@antdv-next/cssinjs": "^1.2.1",
+    "@v-c/util": "^1.4.4",
+    "dayjs": "^1.11.23"
   },
   "devDependencies": {
-    "csstype": "^3.2.3",
+    "csstype": "^3.2.4",
     "typescript": "~5.9.3"
   },
   "publishConfig": {
