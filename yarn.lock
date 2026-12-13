@@ -227,6 +227,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@antdv-vue/pro-layout@workspace:packages/layout"
   dependencies:
+    "@antdv-next/cssinjs": "npm:^1.2.1"
     "@antdv-vue/pro-listy": "workspace:*"
     "@antdv-vue/pro-provider": "workspace:*"
     "@antdv-vue/pro-utils": "workspace:*"

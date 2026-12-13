@@ -1,5 +1,11 @@
 # @antdv-vue/pro-layout
 
+## 2.1.1
+
+### Patch Changes
+
+- Fix `@antdv-next/cssinjs` imports in the published build output.
+
 ## 2.1.0
 
 ### Minor Changes

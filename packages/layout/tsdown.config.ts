@@ -41,6 +41,7 @@ export default defineConfig({
       '@v-c/resize-observer',
       /^dayjs\//,
       /^antdv-next\//,
+      '@antdv-next/cssinjs',
       /^@antdv-next\/cssinjs\//,
     ],
   },

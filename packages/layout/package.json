@@ -1,7 +1,7 @@
 {
   "name": "@antdv-vue/pro-layout",
   "type": "module",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "description": "@antdv-vue/pro-layout",
   "repository": {
     "type": "git",
@@ -50,6 +50,7 @@
     "vue": ">=3.5.30"
   },
   "dependencies": {
+    "@antdv-next/cssinjs": "^1.2.1",
     "@antdv-vue/pro-listy": "workspace:*",
     "@antdv-vue/pro-provider": "workspace:*",
     "@antdv-vue/pro-utils": "workspace:*",
